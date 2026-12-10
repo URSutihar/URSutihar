@@ -1,102 +1,114 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,70:1B160A,100:FFC83D&height=170&section=header&text=Utkarsh%20Raj%20Sutihar&fontSize=42&fontColor=F5F1E8&fontAlignY=38&desc=research%20%C2%B7%20systems%20%C2%B7%20responsible%20AI&descAlignY=61&descSize=18&descColor=F5F1E8" alt="Utkarsh Raj Sutihar — research, systems, responsible AI" width="100%" />
-</p>
-
-<p align="center"><strong>Applied AI researcher · systems builder · founder</strong></p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sutihar/"><img src="https://img.shields.io/badge/LinkedIn-Utkarsh%20Raj%20Sutihar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://sutihar.com/utkarsh"><img src="https://img.shields.io/badge/Website-sutihar.com-111111?style=flat-square" alt="Website" /></a>
-  <a href="https://apinae.dev"><img src="https://img.shields.io/badge/Founder-apinae-FFC83D?style=flat-square&labelColor=111111" alt="Founder of apinae" /></a>
-</p>
-
-## About me
-
-I study how data, models, and software systems make decisions — then build tools that make those decisions easier to inspect, test, and improve.
-
-- Engineering Systems and Design student at SUTD, focused on AI, business analytics, and operations research.
-- Research interests: ranking and choice, complex systems, optimization, trustworthy AI, and evaluation.
-- I also founded [apinae](https://apinae.dev), where I explore safer ways for API vendors and their customers to handle technical change.
-
-## Tech stack
-
-### Research & data
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Utkarsh Raj Sutihar. I model randomness in quantum systems, neural networks and markets. Beside it, today's gambler's ruin walks." src="assets/hero-light.svg" width="100%">
+</picture>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white" alt="Julia" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <a href="https://www.linkedin.com/in/sutihar/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="Contact me on LinkedIn" src="assets/btn-linkedin-light.svg" height="44"></picture></a>
+  &nbsp;
+  <a href="#live-demos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-demos-dark.svg"><img alt="Open the live demos" src="assets/btn-demos-light.svg" height="44"></picture></a>
 </p>
 
-### Systems & interfaces
+## Three fields, one question
 
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=white" alt="D3.js" />
-</p>
+Most of my work asks how a random process behaves, and what a model can still say about it.
 
-## Research
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readings-dark.svg">
+  <img alt="Physics and maths: 4.5M+ human and machine judgements, ranked (hodgerank). AI: 638K records behind a grounded LLM analyst (pokedex-chat). Finance: 2,977 stocks forecast, then optimised (portfolio-optimisation)." src="assets/readings-light.svg" width="100%">
+</picture>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>HodgeRank</h3>
-      <p>Computational-topology research on consistency and higher-order disagreement in human and machine perceptual judgments.</p>
-      <p><strong>Evidence:</strong> 4.5M+ comparisons, controlled null models, statistical validation, interactive visualization.</p>
-      <a href="https://github.com/URSutihar/hodgerank">Explore project →</a>
+    <th align="left" width="33%">Physics and maths</th>
+    <th align="left" width="33%">AI</th>
+    <th align="left" width="33%">Finance</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/neural-quantum-states"><b>neural-quantum-states</b></a><br>
+      RBM wave function for the transverse-field Ising model, by variational Monte Carlo
     </td>
-    <td width="50%" valign="top">
-      <h3>Decision systems & optimisation</h3>
-      <p>Models for choices under constraints: stochastic ecosystems, routing, and preference modelling.</p>
-      <p><strong>Methods:</strong> Monte Carlo simulation, genetic algorithms, simulated annealing, ant-colony optimisation, interpretable ML.</p>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/diffusion-from-scratch"><b>diffusion-from-scratch</b></a><br>
+      A denoising diffusion model (DDPM) from first principles in NumPy
+    </td>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/portfolio-optimisation"><b>portfolio-optimisation</b></a><br>
+      Holt-Winters forecasts, then mean-variance optimisation in Julia
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/hodgerank"><b>hodgerank</b></a><br>
+      Hodge theory splits consistent rankings from cyclic disagreement
+    </td>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/baerly-awake"><b>baerly-awake</b></a><br>
+      Self-correcting multi-agent AML framework on LangGraph and Neo4j
+    </td>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/equity-research"><b>equity-research</b></a><br>
+      Full DCF models: ASML (buy) and FormFactor (sell)
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/spacecraft-station-keeping"><b>spacecraft-station-keeping</b></a><br>
+      Holding a spacecraft at an unstable Sun-Earth equilibrium
+    </td>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/pokedex-chat"><b>pokedex-chat</b></a><br>
+      Grounded LLM analyst: SQL tool calls plus web-search RAG
+    </td>
+    <td valign="top">
+      <a href="https://github.com/URSutihar/gamblers-ruin"><b>gamblers-ruin</b></a><br>
+      Investment risk as a random walk, solved with difference equations
     </td>
   </tr>
 </table>
 
-## Featured projects
+More: [national-tour-metaheuristics](https://github.com/URSutihar/national-tour-metaheuristics), [Ecosystem-ABS](https://github.com/URSutihar/Ecosystem-ABS), [bayesian-linear-regression](https://github.com/URSutihar/bayesian-linear-regression), [car-safety-choice-prediction](https://github.com/URSutihar/car-safety-choice-prediction), [slb-procurement-nlp](https://github.com/URSutihar/slb-procurement-nlp), [cr-statsbot](https://github.com/URSutihar/cr-statsbot), [agentflow-xrpl](https://github.com/URSutihar/agentflow-xrpl).
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Multi-Agent AML Automation</h3>
-      <p>Agent workflow that turns regulatory requirements into executable monitoring rules, with shared state, structured outputs, testing, and refinement.</p>
-      <p><strong>Built with:</strong> FastAPI, LangGraph, PostgreSQL, Neo4j, Docker</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>AgentFlow XRPL</h3>
-      <p>Visual orchestration for conditional workflows on XRP Ledger, including escrow, DID verification, and cryptographic preimage validation.</p>
-      <p><strong>Built with:</strong> ReactFlow, JavaScript, XRPL</p>
-      <a href="https://github.com/URSutihar/agentflow-xrpl">View repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Procurement NLP</h3>
-      <p>Applied sentence embeddings, clustering, and PCA to 1.2M+ procurement records to investigate material and supply-cost drivers.</p>
-      <p><strong>Built with:</strong> Python, BERT, pandas, scikit-learn</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>apinae</h3>
-      <p>Founder project exploring evidence-led API migration: approved change specification, conformance testing, minimal customer patch, and human review.</p>
-      <p><strong>Focus:</strong> trustworthy developer infrastructure</p>
-      <a href="https://apinae.dev">Visit apinae →</a>
-    </td>
-  </tr>
-</table>
+## Two calls, priced daily
 
-## Background
+Two equity research reports, checked against the market's close every morning.
 
-B.Eng., Engineering Systems and Design — Singapore University of Technology and Design  
-Specialisations: Financial Services; Business Analytics & Operations Research · Minor: Artificial Intelligence
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calls-dark.svg">
+  <img alt="ASML (buy, target $1,775) and FormFactor (sell, DCF value $70.55), each plotted against its daily close since the report." src="assets/calls-light.svg" width="100%">
+</picture>
 
-Previously Technology Intern at Accenture, working on functional specifications, traceability, system-integration testing, and defect validation.
+## Three supervisors, three open questions
 
-<p align="center"><i>Interested in research collaborations and hard systems problems.</i></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg">
+  <img alt="Research: neural-network quantum states for the transverse-field Ising model, with Assoc Prof Dario Poletti, since Oct 2026; photonics, AI for 3D-printed micro-optics, with Dr Bradley Camburn, since Oct 2026; HodgeRank on human and machine perceptual judgements, with Assoc Prof Daniel Leykam, since Jun 2026." src="assets/research-light.svg" width="100%">
+</picture>
+
+<h2 id="live-demos">Four things you can try right now</h2>
+
+| Demo | What it does | Built with |
+| :-- | :-- | :-- |
+| **[Snorelags](https://jetlag-planner.vercel.app/welcome)** | Turns chronobiology into a personalised jet lag plan | Python, Gemini, PWA |
+| **[pokedex-chat](https://pokedex-chat.vercel.app)** | Answers questions by querying its own database, then the web | FastAPI, SQLite, RAG |
+| **[Ecosystem-ABS](https://ecosystem-abs.vercel.app)** | Pits generalist species against specialists in a Monte Carlo world | JavaScript, D3 |
+| **[gym-tracker](https://sutiharprogress.streamlit.app/)** | Turns daily logs and watch screenshots into an empirical TDEE | Python, OCR, Streamlit |
+
+## The commit record
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="Public contributions over the last 12 months, as a calendar." src="assets/activity-light.svg" width="100%">
+</picture>
+
+## What the work is built with
+
+**Numerics:** Python, Julia (JuMP, Mosek), R, MATLAB, NumPy, JAX and NetKet<br>
+**Machine learning:** PyTorch, scikit-learn, XGBoost, SHAP, BERT<br>
+**Optimisation:** Gurobi, genetic algorithms, simulated annealing, ant colony optimisation<br>
+**Systems:** FastAPI, LangGraph, Neo4j, SQLite, TypeScript, React, D3, Streamlit
+
+---
+
+<sub>Singapore. The pictures on this page are drawn by <a href="scripts/build.py">scripts/build.py</a> and redrawn every morning by a GitHub Action. Prices come from Yahoo Finance and are not investment advice.</sub>
