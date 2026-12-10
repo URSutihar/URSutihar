@@ -112,7 +112,7 @@ def style(mode: str, extra: str = "") -> str:
     return (
         f"<style>\n{STAMP}\n{CRITIQUE}\n"
         f":root{{{tokens}--font-display:{FONT_DISPLAY};--font-outlier:{FONT_MONO};"
-        "--ease-out:cubic-bezier(.2,.7,.2,1);--dur-draw:2.4s}\n"
+        "--ease-out:cubic-bezier(.2,.7,.2,1)}\n"
         "text{font-family:var(--font-display);font-weight:400}"
         ".h{font-weight:500;letter-spacing:-0.03em}.b{font-weight:500}"
         ".m{font-family:var(--font-outlier);font-variant-numeric:tabular-nums slashed-zero}"
@@ -218,16 +218,15 @@ def hero() -> None:
     for k, p in enumerate(walks):
         d = "M" + " L".join(f"{X(i):.1f},{Y(v):.1f}" for i, v in enumerate(p))
         cls = "s-cool" if p[-1] == top else ("s-rule-2" if p[-1] == 0 else "s-muted")
-        paths.append(f'<path d="{d}" pathLength="1" class="walk {cls}" style="animation-delay:{k * 45}ms"/>')
+        paths.append(f'<path d="{d}" class="walk {cls}"/>')
 
     outcome = f"{ruined} ruined, {won} reached {top}" + (f", {walking} still walking" if walking else "")
     body = [
         surface(0, 0, W, H, "f-paper s-rule"),
-        text(40, 118, "Utkarsh Raj", 56, "h f-ink"),
-        text(40, 178, "Sutihar", 56, "h f-ink"),
-        text(40, 232, "I model randomness in quantum systems,", 20, "f-ink-2"),
-        text(40, 260, "neural networks and markets.", 20, "f-ink-2"),
-        text(40, 318, "Engineering Systems and Design, SUTD, class of 2027", 15, "f-muted"),
+        text(40, 138, "Utkarsh Raj", 56, "h f-ink"),
+        text(40, 198, "Sutihar", 56, "h f-ink"),
+        text(40, 252, "I model randomness in quantum systems,", 20, "f-ink-2"),
+        text(40, 280, "neural networks and markets.", 20, "f-ink-2"),
         surface(px, py, pw, ph),
         text(px + 24, py + 36, "Gambler's ruin, drawn today", 16, "b f-ink"),
         text(px + pw - 24, py + 36, TODAY.isoformat(), 15, "m f-cool", "end"),
@@ -241,10 +240,7 @@ def hero() -> None:
         text(px + 24, py + 268, outcome, 15, "m f-ink-2"),
         text(px + 24, py + 292, f"theory: P(ruin) = 1 − {start}/{top} = 0.50", 15, "m f-muted"),
     ]
-    css = (".walk{fill:none;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;"
-           "stroke-dasharray:1;animation:draw var(--dur-draw) var(--ease-out) both}"
-           "@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}"
-           "@media (prefers-reduced-motion: reduce){.walk{animation:none}}")
+    css = ".walk{fill:none;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}"
     title = (f"Utkarsh Raj Sutihar. I model randomness in quantum systems, neural networks and markets. "
              f"Today's {n_walks} gambler's ruin walks: {outcome}.")
     for mode in MODES:
@@ -258,7 +254,7 @@ def readings() -> None:
         ("AI", "638K", "records behind a grounded LLM analyst", "pokedex-chat"),
         ("Finance", "2,977", "stocks forecast, then optimised", "portfolio-optimisation"),
     ]
-    W, H = 1000, 196
+    W, H = 1000, 172
     cw = W / 3
     body = [surface(0, 0, W, H)]
     for i in (1, 2):
@@ -269,7 +265,6 @@ def readings() -> None:
             text(x, 44, label, 15, "b f-muted"),
             text(x, 108, fig, 54, "m f-ink"),
             text(x, 144, cap, 15, "f-ink-2"),
-            text(x, 170, repo, 15, "m f-cool"),
         ]
     title = "; ".join(f"{l}: {f} {c} ({r})" for l, f, c, r in cols)
     for mode in MODES:
@@ -278,7 +273,7 @@ def readings() -> None:
 
 def calls() -> None:
     """Each equity call against the market's daily close since the report."""
-    W, H = 1000, 336
+    W, H = 1000, 312
     cw = W / 2
     body = [surface(0, 0, W, H),
             f'<line x1="{cw}" x2="{cw}" y1="0" y2="{H}" class="hair s-rule"/>']
@@ -295,7 +290,7 @@ def calls() -> None:
         chip_w = 20 + len(chip) * 8.3
 
         # chart box
-        gx0, gx1, gy0, gy1 = x0, x1, 166, 280
+        gx0, gx1, gy0, gy1 = x0, x1, 142, 256
         vals = [v for _, v in series] + [c["line"], c["ref"]]
         lo, hi = min(vals), max(vals)
         pad = (hi - lo) * 0.08 or 1
@@ -320,7 +315,6 @@ def calls() -> None:
             text(x1 - chip_w / 2, 43, chip, 15, "b f-ink", "middle"),
             text(x0, 106, f"${last:,.2f}", 42, "m f-ink"),
             text(x1, 106, f"close, {date_label(last_d)}", 15, "f-muted", "end"),
-            text(x0, 136, sentence, 15, "f-ink-2"),
             f'<line x1="{gx0}" x2="{gx1}" y1="{Y(c["line"]):.1f}" y2="{Y(c["line"]):.1f}" class="hair s-accent" stroke-width="1.5"/>',
             f'<line x1="{gx0}" x2="{gx1}" y1="{Y(c["ref"]):.1f}" y2="{Y(c["ref"]):.1f}" class="hair s-rule-2"/>',
             f'<path d="{d}" class="s-cool" fill="none" stroke-width="2" stroke-linejoin="round"/>',
@@ -329,8 +323,8 @@ def calls() -> None:
                  f"{c['line_label']} {c['line']:,.2f}", 15, "f-muted", ta),
             text(rx, Y(c["ref"]) + (-7 if c["ref"] > c["line"] else 18),
                  f"{c['ref_label']} {c['ref']:,.2f}", 15, "f-muted", ra),
-            text(gx0, 312, date_label(series[0][0]), 15, "m f-muted"),
-            text(gx1, 312, date_label(last_d), 15, "m f-muted", "end"),
+            text(gx0, 288, date_label(series[0][0]), 15, "m f-muted"),
+            text(gx1, 288, date_label(last_d), 15, "m f-muted", "end"),
         ]
         alts.append(f"{c['name']} ({c['call']}): close ${last:,.2f} on {date_label(last_d)}; {sentence}")
     title = ". ".join(alts) + "."
@@ -398,7 +392,7 @@ def research() -> None:
             f'<line x1="{spine}" x2="{spine + 12}" y1="{y + 34}" y2="{y + 34}" class="hair s-rule-2"/>',
             text(spine + 28, y + 40, project, 19, "b f-ink"),
             f'<text x="{spine + 28}" y="{y + 68}" font-size="15"><tspan class="f-accent b">{escape(person)}</tspan>'
-            f'<tspan class="f-muted">, undergraduate research at SUTD</tspan></text>',
+            "</text>",
             text(W - 28, y + 40, f"since {since}", 15, "m f-cool", "end"),
         ]
         if i < len(RESEARCH) - 1:
@@ -411,7 +405,6 @@ def research() -> None:
 def buttons() -> None:
     specs = [
         ("btn-linkedin", "Contact me on LinkedIn", "f-accent s-accent", "f-accent-ink"),
-        ("btn-demos", "Open the live demos", "f-paper-2 s-rule-2", "f-ink"),
     ]
     for name, label, box, ink in specs:
         w = int(36 + len(label) * 8.6)
