@@ -30,6 +30,7 @@ I study how data, models, and software systems make decisions — then build too
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/JAX-A8B9CC?style=for-the-badge" alt="JAX" />
 </p>
 
 ### Systems & interfaces
@@ -51,7 +52,22 @@ I study how data, models, and software systems make decisions — then build too
       <h3>HodgeRank</h3>
       <p>Computational-topology research on consistency and higher-order disagreement in human and machine perceptual judgments.</p>
       <p><strong>Evidence:</strong> 4.5M+ comparisons, controlled null models, statistical validation, interactive visualization.</p>
+      <p><strong>Supervisor:</strong> Assoc Prof Daniel Leykam</p>
       <a href="https://github.com/URSutihar/hodgerank">Explore project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Neural Quantum States</h3>
+      <p>Reproducing Carleo & Troyer: a restricted Boltzmann machine wavefunction trained by variational Monte Carlo on the transverse-field Ising model.</p>
+      <p><strong>Built with:</strong> NetKet, JAX</p>
+      <p><strong>Supervisor:</strong> Assoc Prof Dario Poletti</p>
+      <a href="https://github.com/URSutihar/neural-quantum-states">Explore project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI for 3D-printed micro-optics</h3>
+      <p>Predicting the as-printed shape of 3D-printed micro-lenses with deep learning, and simulating how they shape light.</p>
+      <p><strong>Supervisor:</strong> Dr Bradley Camburn</p>
     </td>
     <td width="50%" valign="top">
       <h3>Decision systems & optimisation</h3>
@@ -90,12 +106,41 @@ I study how data, models, and software systems make decisions — then build too
       <a href="https://apinae.dev">Visit apinae →</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Equity Research</h3>
+      <p>Sell-side-style reports with 10-year FCFF DCF models: ASML (BUY, $1,775 target, 47.9% implied upside) and FormFactor (SELL, US$70.55 value, 13.2% below market).</p>
+      <p><strong>Built with:</strong> DCF, comparables, reverse DCF, sensitivity analysis</p>
+      <a href="https://github.com/URSutihar/equity-research">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Portfolio Optimisation</h3>
+      <p>Holt-Winters forecasts of 2,977 stocks feeding a mean-variance portfolio model.</p>
+      <p><strong>Built with:</strong> Python, Julia, JuMP, Mosek</p>
+      <a href="https://github.com/URSutihar/portfolio-optimisation">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Grounded LLM Analyst</h3>
+      <p>SQL tool-calling over a 638K-record knowledge base, with web-search RAG for anything outside it.</p>
+      <p><strong>Built with:</strong> FastAPI, SQLite, Python</p>
+      <a href="https://github.com/URSutihar/pokedex-chat">View repository →</a> · <a href="https://pokedex-chat.vercel.app">Live demo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Diffusion Model from Scratch</h3>
+      <p>A denoising diffusion model (DDPM) built from first principles in NumPy.</p>
+      <p><strong>Built with:</strong> Python, NumPy</p>
+      <a href="https://github.com/URSutihar/diffusion-from-scratch">View repository →</a>
+    </td>
+  </tr>
 </table>
 
 ## Background
 
 B.Eng., Engineering Systems and Design — Singapore University of Technology and Design  
-Specialisations: Financial Services; Business Analytics & Operations Research · Minor: Artificial Intelligence
+SUTD Design & Engineering Scholar  
+Specialisations: Financial Services; Business Analytics & Operations Research · Minors: Artificial Intelligence; Design, Technology and Society
 
 Previously Technology Intern at Accenture, working on functional specifications, traceability, system-integration testing, and defect validation.
 
